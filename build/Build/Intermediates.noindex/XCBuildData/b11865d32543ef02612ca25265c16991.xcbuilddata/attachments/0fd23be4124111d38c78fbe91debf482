@@ -1,0 +1,119 @@
+{
+  "" : {
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/cc99-primary.dia",
+    "emit-module-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/cc99-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/cc99-primary-emit-module.dia",
+    "pch" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/cc99-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/cc99-primary.swiftdeps"
+  },
+  "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Models/GameModel.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameModel~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Models/SettingsModel.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsModel~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/QuantumQuestApp.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/QuantumQuestApp~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Services/SyncService.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SyncService~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/ViewModels/GameViewModel.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameViewModel~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/ViewModels/OnboardingViewModel.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingViewModel~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Views/ContentView.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Views/GameView.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/GameView~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Views/OnboardingView.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/igor/Documents/Applications/cc99/cc99/Views/SettingsView.swift" : {
+    "const-values" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/igor/Documents/Applications/cc99/build/Build/Intermediates.noindex/cc99.build/Debug-iphonesimulator/cc99.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  }
+}

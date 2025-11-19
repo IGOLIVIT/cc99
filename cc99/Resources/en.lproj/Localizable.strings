@@ -1,0 +1,55 @@
+/* 
+  Localizable.strings
+  QuantumQuest
+  
+  English localization
+*/
+
+/* General */
+"level" = "Level";
+"score" = "Score";
+"total" = "Total";
+"start" = "Start";
+"pause" = "Pause";
+"resume" = "Resume";
+"restart" = "Restart";
+"next" = "Next";
+"previous" = "Previous";
+"settings" = "Settings";
+"close" = "Close";
+"done" = "Done";
+"cancel" = "Cancel";
+
+/* Game */
+"moves" = "Moves";
+"time" = "Time";
+"target" = "Target";
+"matches" = "matches";
+"level_complete" = "Level Complete!";
+"grid_size" = "Grid Size";
+"time_limit" = "Time Limit";
+
+/* Onboarding */
+"get_started" = "Get Started";
+
+/* Settings */
+"statistics" = "Statistics";
+"levels" = "Levels";
+"current" = "Current";
+"visual_theme" = "Visual Theme";
+"audio_settings" = "Audio Settings";
+"sound_effects" = "Sound Effects";
+"background_music" = "Background Music";
+"haptic_feedback" = "Haptic Feedback";
+"difficulty_level" = "Difficulty Level";
+"game_options" = "Game Options";
+"notifications" = "Notifications";
+"view_achievements" = "View Achievements";
+"reset_all_progress" = "Reset All Progress";
+"reset_game" = "Reset Game";
+"reset_message" = "Are you sure? All progress will be lost.";
+
+/* Achievements */
+"achievements" = "Achievements";
+"unlocked" = "Unlocked";
+

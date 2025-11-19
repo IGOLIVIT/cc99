@@ -1,0 +1,24 @@
+{
+  "source": "/Users/igor/Documents/Applications/cc99/cc99/Views/OnboardingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Get Started",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Next",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 75
+        }
+      }
+    ]
+  },
+  "version": 1
+}
